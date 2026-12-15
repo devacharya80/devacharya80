@@ -1,71 +1,45 @@
-# Hi, I'm Devacharya 👋
+# Devacharya
 
-### Full-Stack Developer | MERN | TypeScript | AI
+**Software Engineer | Backend & Full-Stack Development | TypeScript · Node.js · React · PostgreSQL**
 
-I build full-stack applications and AI-powered products with a focus on practical problem solving, clean architecture, and real-world use cases.
+I build full-stack products and backend systems, with a growing focus on distributed systems, cloud infrastructure, and AI-powered applications.
 
-- 🚀 Building production-oriented full-stack applications
-- 🤖 Exploring LLMs, RAG, and AI-powered workflows
-- 🧠 Strengthening data structures, algorithms, and software engineering fundamentals
-- 🌱 Learning by building, shipping, and improving real projects
+Based in Bengaluru, India · Open to **SDE-1, Backend, Full-Stack, and Software Engineering Intern** opportunities.
 
-## 🛠️ Tech Stack
+[Portfolio](https://devacharya-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deva-charya/) · [LeetCode](https://leetcode.com/u/devacharya)
 
-**Languages**
+## Selected work
 
-JavaScript · TypeScript · Python · SQL
+| Project | What I built | Engineering highlights |
+| --- | --- | --- |
+| **[PointerAI](https://github.com/devacharya80/PointerAi)** · [Live app](https://pointerai-phi.vercel.app/chat) | Personalized AI learning assistant with conversational history and contextual responses. | TypeScript, Express, PostgreSQL/Prisma, Redis rate limiting, JWT + Google OAuth, SSE streaming, Tavily search with citations. |
+| **[Discover](https://github.com/devacharya80/Discover)** | Location-first company and job discovery platform with maps, job search, saved jobs, and application flows. | React, TypeScript, MapLibre, Express, PostgreSQL/Prisma, external job ingestion, deduplication, GitHub Actions, Docker Compose. |
+| **[Server-Craft](https://github.com/devacharya80/Server-Craft)** · *In development* | Backend practice platform for building and evaluating real API implementations. | Microservices-oriented design; working toward Kafka-based submissions, isolated Docker execution, hidden HTTP tests, and WebSocket updates. |
+| **[Airbnb clone](https://github.com/devacharya80/Airbnb)** · [Live app](https://airbnb-3p9y.onrender.com/listings) | Property rental application with listing management and server-rendered pages. | Node.js, Express, MongoDB, EJS, authentication and CRUD workflows. |
 
-**Frontend**
+> **What I'm building next:** Server-Craft's first end-to-end submission flow, while improving my Docker, CI/CD, AWS, and backend engineering skills.
 
-React · HTML · CSS · Tailwind CSS
+## Technical toolkit
 
-**Backend**
+- **Languages:** TypeScript, JavaScript, Python, SQL
+- **Backend & APIs:** Node.js, Express, FastAPI, REST, JWT, OAuth, SSE
+- **Data:** PostgreSQL, Prisma, Redis, MongoDB, Mongoose
+- **Frontend:** React, Vite, Tailwind CSS, TanStack Query, MapLibre
+- **AI applications:** LLM API integration, context-aware prompting, retrieval through web search
+- **Tools:** Git, GitHub, Postman, Docker, GitHub Actions
 
-Node.js · Express.js · REST APIs
+**Currently learning and applying:** Kafka, AWS, distributed-system fundamentals, and production-oriented CI/CD.
 
-**Databases**
+## Experience & approach
 
-MongoDB · PostgreSQL · Prisma
+- **Software Engineer Intern — Ideactra:** Worked on frontend experiences with React, TypeScript, and dashboards; subsequently contributed to Java/Spring Boot and React development.
+- I enjoy moving beyond feature implementation into **API design, authentication, data modeling, reliability, testing, and deployment**.
+- I practice data structures and algorithms alongside building products. [LeetCode profile](https://leetcode.com/u/devacharya).
 
-**AI**
+## Let's connect
 
-LLM APIs · RAG · AI-powered applications
-
-**Tools**
-
-Git · GitHub · Docker · Postman
-
-## 🚀 Featured Projects
-
-### 🔎 Discover
-Location-based company discovery platform built with React, TypeScript, Node.js, PostgreSQL, PostGIS, and Prisma.
-
-**Focus:** Geospatial search · Interactive maps · REST APIs · PostgreSQL · Full-stack architecture
-
-### 🤖 SigmaGPT
-AI-powered application exploring LLM-based interactions and modern AI application development.
-
-### 🏠 MAJORPROJECT
-Full-stack property discovery platform focused on real-world application development and product functionality.
-
-### 📅 Meetly
-Full-stack application focused on building practical product features and modern web application workflows.
-
-## 📚 Currently Learning
-
-- Advanced backend architecture
-- System design
-- RAG & LLM applications
-- Data structures & algorithms
-- Docker and deployment
-- Open-source development
-
-## 🤝 Open to Opportunities
-
-I'm currently looking for software engineering internships and entry-level opportunities where I can build useful products, work with strong engineering teams, and continue growing as a developer.
-
-📫 **GitHub:** [@devacharya80](https://github.com/devacharya80)
+I'm interested in teams building reliable software, useful products, and practical AI-enabled applications. For roles, collaborations, or engineering conversations, reach me on [LinkedIn](https://www.linkedin.com/in/deva-charya/) or explore my [portfolio](https://devacharya-portfolio.vercel.app/).
 
 ---
 
-> Build. Learn. Ship. Repeat. 🚀
+*I care about building software I can explain, test, and improve — not just demo.*
