@@ -1,45 +1,46 @@
-# Devacharya
+# Deva Charya
 
-**Software Engineer | Backend & Full-Stack Development | TypeScript · Node.js · React · PostgreSQL**
+**Full-Stack Software Engineer | Node.js · TypeScript · React · PostgreSQL**
 
-I build full-stack products and backend systems, with a growing focus on distributed systems, cloud infrastructure, and AI-powered applications.
+I'm a computer science graduate focused on building backend systems and practical full-stack applications. My projects cover REST APIs, authentication, relational data modeling, external job ingestion, and LLM integrations.
 
-Based in Bengaluru, India · Open to **SDE-1, Backend, Full-Stack, and Software Engineering Intern** opportunities.
+Previously **Software Engineer Intern at Ideactra Technologies (Jul–Aug 2026)**, working on React job-management workflows, analytics dashboards, API integration, and frontend debugging.
 
-[Portfolio](https://devacharya-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deva-charya/) · [LeetCode](https://leetcode.com/u/devacharya)
+📍 Bengaluru, India · Open to **SDE-1, Backend, and Full-Stack Software Engineer** roles in Bengaluru, Hyderabad, or remote India.
 
-## Selected work
+[Portfolio](https://devacharya-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deva-charya/) · [LeetCode](https://leetcode.com/u/devacharya) · [Email](mailto:dhanudeva80@gmail.com)
 
-| Project | What I built | Engineering highlights |
+## Featured projects
+
+| Project | What it does | Engineering highlights |
 | --- | --- | --- |
-| **[PointerAI](https://github.com/devacharya80/PointerAi)** · [Live app](https://pointerai-phi.vercel.app/chat) | Personalized AI learning assistant with conversational history and contextual responses. | TypeScript, Express, PostgreSQL/Prisma, Redis rate limiting, JWT + Google OAuth, SSE streaming, Tavily search with citations. |
-| **[Discover](https://github.com/devacharya80/Discover)** | Location-first company and job discovery platform with maps, job search, saved jobs, and application flows. | React, TypeScript, MapLibre, Express, PostgreSQL/Prisma, external job ingestion, deduplication, GitHub Actions, Docker Compose. |
-| **[Server-Craft](https://github.com/devacharya80/Server-Craft)** · *In development* | Backend practice platform for building and evaluating real API implementations. | Microservices-oriented design; working toward Kafka-based submissions, isolated Docker execution, hidden HTTP tests, and WebSocket updates. |
-| **[Airbnb clone](https://github.com/devacharya80/Airbnb)** · [Live app](https://airbnb-3p9y.onrender.com/listings) | Property rental application with listing management and server-rendered pages. | Node.js, Express, MongoDB, EJS, authentication and CRUD workflows. |
+| **[Discover](https://github.com/devacharya80/Discover)** · [Live app](https://discover-liart.vercel.app/) | Location-based company and job discovery, saved jobs, applications, and recruiter workflows. | Adzuna multi-page ingestion and normalization; provider-ID deduplication with SHA-256 fingerprints for diagnostics; PostgreSQL/Prisma schema, indexes and transactions; cookie-based JWT and role-based access; MapLibre/geolocation; Docker Compose and GitHub Actions CI. |
+| **[PointerAI](https://github.com/devacharya80/PointerAi)** · [Live app](https://pointerai-phi.vercel.app/chat) | Personalized AI learning assistant with streamed responses and cited web sources. | SSE with upstream cancellation on disconnect; query clarification and Tavily search; JWT access/refresh sessions, Google OAuth, and Redis sliding-window rate limiting. |
+| **[StayNest](https://github.com/devacharya80/StayNest)** · [Live app](https://airbnb-3p9y.onrender.com/listings) | Server-rendered property rental platform with listings and reviews. | Express, MongoDB/Mongoose and EJS; Passport sessions, owner authorization, Cloudinary image uploads, Mapbox geocoding, and Joi validation. |
 
-> **What I'm building next:** Server-Craft's first end-to-end submission flow, while improving my Docker, CI/CD, AWS, and backend engineering skills.
+## Currently building
+
+**[Server-Craft](https://github.com/devacharya80/Server-Craft)** — A backend engineering practice platform **in development**. The goal is to let developers implement APIs in a browser and evaluate submissions with isolated Docker execution and hidden HTTP tests. The full submission/evaluation flow and real-time feedback are planned; see the repository for current progress.
 
 ## Technical toolkit
 
 - **Languages:** TypeScript, JavaScript, Python, SQL
-- **Backend & APIs:** Node.js, Express, FastAPI, REST, JWT, OAuth, SSE
-- **Data:** PostgreSQL, Prisma, Redis, MongoDB, Mongoose
-- **Frontend:** React, Vite, Tailwind CSS, TanStack Query, MapLibre
-- **AI applications:** LLM API integration, context-aware prompting, retrieval through web search
-- **Tools:** Git, GitHub, Postman, Docker, GitHub Actions
+- **Backend & APIs:** Node.js, Express.js, FastAPI, REST APIs, JWT, OAuth 2.0, RBAC, SSE, Zod
+- **Databases:** PostgreSQL, Prisma ORM, Redis, MongoDB, Mongoose
+- **Frontend:** React, Recharts, MapLibre, EJS
+- **AI applications:** Groq API (GPT-OSS-20B), Tavily web search, LLM integration
+- **Cloud & tooling:** AWS EC2, Docker, GitHub Actions CI, Git, GitHub
 
-**Currently learning and applying:** Kafka, AWS, distributed-system fundamentals, and production-oriented CI/CD.
+## Experience & achievements
 
-## Experience & approach
+**Software Engineer Intern — Ideactra Technologies Pvt. Ltd.** · Jul–Aug 2026
 
-- **Software Engineer Intern — Ideactra:** Worked on frontend experiences with React, TypeScript, and dashboards; subsequently contributed to Java/Spring Boot and React development.
-- I enjoy moving beyond feature implementation into **API design, authentication, data modeling, reliability, testing, and deployment**.
-- I practice data structures and algorithms alongside building products. [LeetCode profile](https://leetcode.com/u/devacharya).
+- Built React job-management interfaces and a Recharts dashboard using REST APIs.
+- Debugged an infinite-reload issue caused by chained API calls and duplicate cards caused by stale pagination/loading state.
+- Reviewed frontend pull requests for component structure and API error handling.
 
-## Let's connect
+**DSA:** Solved **360+ LeetCode problems** in Python with a **200-day coding streak**. [View profile](https://leetcode.com/u/devacharya).
 
-I'm interested in teams building reliable software, useful products, and practical AI-enabled applications. For roles, collaborations, or engineering conversations, reach me on [LinkedIn](https://www.linkedin.com/in/deva-charya/) or explore my [portfolio](https://devacharya-portfolio.vercel.app/).
+## Contact
 
----
-
-*I care about building software I can explain, test, and improve — not just demo.*
+Interested in SDE-1, backend, and full-stack opportunities. Reach me through [LinkedIn](https://www.linkedin.com/in/deva-charya/), [email](mailto:dhanudeva80@gmail.com), or my [portfolio](https://devacharya-portfolio.vercel.app/).
